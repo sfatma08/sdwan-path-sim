@@ -1,0 +1,12 @@
+{
+  "duration_ms": 20000,
+  "sample_interval_ms": 2000,
+  "links": ["mpls", "broadband", "lte"],
+  "events": [
+    { "at_ms": 4000,  "link": "mpls", "loss_pct": 3.0 },
+    { "at_ms": 8000,  "link": "mpls", "up": false },
+    { "at_ms": 12000, "link": "mpls", "up": true, "loss_pct": 0.1, "latency_ms": 25.0 },
+    { "at_ms": 14000, "link": "broadband", "latency_ms": 90.0 },
+    { "at_ms": 16000, "link": "broadband", "latency_ms": 35.0 }
+  ]
+}

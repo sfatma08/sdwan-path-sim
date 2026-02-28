@@ -5,3 +5,7 @@ add_test(NAME test_policy COMMAND test_policy)
 add_executable(test_simulator test_simulator.cpp)
 target_link_libraries(test_simulator PRIVATE sdwan_lib)
 add_test(NAME test_simulator COMMAND test_simulator)
+
+add_executable(test_scenario_event_driven test_scenario_event_driven.cpp)
+target_link_libraries(test_scenario_event_driven PRIVATE sdwan_lib)
+add_test(NAME test_scenario_event_driven COMMAND test_scenario_event_driven)

@@ -7,7 +7,7 @@ int main() {
   m.set_link("b", {50.0, 0.0, 0.0, true});
 
   sdwan::Policy p;
-  auto best = p.select_path(m, {"a","b"});
+  auto best = p.select_best(m, {"a","b"});
   assert(best == "a");
   return 0;
 }

@@ -1,0 +1,8 @@
+-- Using the multi-header code from /home/sfatma/projects/sdwan-path-sim/build/_deps/nlohmann_json-src/include/
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/sfatma/projects/sdwan-path-sim/build
+[ 14%] Building CXX object CMakeFiles/sdwan_lib.dir/src/model.cpp.o
+[ 14%] Building CXX object CMakeFiles/sdwan_lib.dir/src/policy.cpp.o
+[ 21%] Building CXX object CMakeFiles/sdwan_lib.dir/src/simulator.cpp.o
+[ 28%] Building CXX object CMakeFiles/sdwan_lib.dir/src/scenario.cpp.o

@@ -1,0 +1,57 @@
+{
+  "failovers": 2,
+  "switch_times_ms": [
+    6000,
+    12000
+  ],
+  "time_on_link_ms": {
+    "broadband": 6000,
+    "mpls": 14000
+  },
+  "timeline": [
+    {
+      "chosen": "mpls",
+      "t_ms": 0
+    },
+    {
+      "chosen": "mpls",
+      "t_ms": 2000
+    },
+    {
+      "chosen": "mpls",
+      "t_ms": 4000
+    },
+    {
+      "chosen": "broadband",
+      "t_ms": 6000
+    },
+    {
+      "chosen": "broadband",
+      "t_ms": 8000
+    },
+    {
+      "chosen": "broadband",
+      "t_ms": 10000
+    },
+    {
+      "chosen": "mpls",
+      "t_ms": 12000
+    },
+    {
+      "chosen": "mpls",
+      "t_ms": 14000
+    },
+    {
+      "chosen": "mpls",
+      "t_ms": 16000
+    },
+    {
+      "chosen": "mpls",
+      "t_ms": 18000
+    },
+    {
+      "chosen": "mpls",
+      "t_ms": 20000
+    }
+  ]
+}
